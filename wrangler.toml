@@ -1,0 +1,11 @@
+name = "asterwell"
+main = "worker.mjs"
+compatibility_date = "2026-10-01"
+[[rules]]
+type="Text"
+globs=["**/*.html"]
+fallthrough=true
+[[d1_databases]]
+binding="DB"
+database_name="asterwell-demo"
+database_id="18a99c61-5668-42a1-b676-e476777cf190"
